@@ -1,3 +1,5 @@
+# Instructions
+
 To open the app, go to the Assets folder and open HoloCaptions.unity in Unity on a Windows 10 PC.
 To test the app, go to File > Build & Run. Make sure the platform is set to Windows Store by selecting "Windows Store" from the platform list and clicking on "Switch Platform." The settings should look like this:
 
@@ -6,8 +8,6 @@ Target Device: HoloLens
 UWP Build Type: D3D
 UWP SDK: Latest installed
 Build and run on: Local Machine
-
-# Instructions
 
 Next, make sure "Unity C# Projects" is checked under Debugging. Finally, click Build. Create a new folder in the directory that pops up, name it "App" and select that folder, then click Select. 
 
